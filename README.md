@@ -4,7 +4,7 @@ Security engineer focused on OSINT, threat detection, and AI-agent security. I b
 
 ## Featured projects
 
-- **[osint-framework](https://github.com/nimeshupadhyay12/osint-framework)** — local-first OSINT correlation framework: cited collection, encrypted workspaces, WACZ evidence, and CLI/desktop/team workflows. MIT.
+- **[osint-framework](https://github.com/nimeshupadhyay12/osint-framework)** — local-first OSINT correlation framework: cited collection, encrypted workspaces, WACZ evidence, and CLI/desktop/team workflows. [Docs](https://nimeshupadhyay12.github.io/osint-framework/). MIT.
 - **[anomaly_hunter_universal](https://github.com/nimeshupadhyay12/anomaly_hunter_universal)** — universal threat-hunting platform: schema auto-detection, 21 detectors, 15 Sigma rules, incident correlation, MITRE ATT&CK mapping, and HTML/CSV/JSON reports. MIT.
 - **[AgentFence](https://github.com/nimeshupadhyay12/AgentFence)** — delegation-aware AI-agent security gateway: JWT auth, RBAC/ABAC policies, tenant isolation, MCP routing, and a hash-linked audit trail. MIT.
 - **[Sentinel-AI](https://github.com/nimeshupadhyay12/Sentinel-AI)** — explainable insider-threat detection with adaptive response simulation, a React SOC dashboard, and reproducible CERT research. MIT.
