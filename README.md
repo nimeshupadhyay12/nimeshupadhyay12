@@ -30,7 +30,7 @@ I turn raw logs, alerts, and public sources into evidence a human can review. Ev
 
 | Project | What it does |
 | --- | --- |
-| **[osint-framework](https://github.com/nimeshupadhyay12/osint-framework)**<br><sub>Python · FastAPI · SQLite · MIT</sub> | Local-first OSINT correlation with cited collection, encrypted workspaces, WACZ evidence, and CLI/desktop/team workflows. [Docs](https://nimeshupadhyay12.github.io/osint-framework/) |
+| **[osint-framework](https://github.com/nimeshupadhyay12/osint-framework)**<br><sub>Python · FastAPI · SQLite · MIT</sub> | Local-first OSINT correlation with cited collection, encrypted workspaces, WACZ evidence, and CLI/desktop/team workflows. [Docs](https://nimeshupadhyay12.github.io/osint-framework/) · [PyPI](https://pypi.org/project/osint-correlation-framework/) |
 | **[anomaly_hunter_universal](https://github.com/nimeshupadhyay12/anomaly_hunter_universal)**<br><sub>Python · Sigma · MIT</sub> | Universal threat hunting with schema auto-detection, 21 detectors, 15 Sigma rules, incident correlation, and MITRE ATT&CK mapping. |
 | **[AgentFence](https://github.com/nimeshupadhyay12/AgentFence)**<br><sub>Python · JWT · MCP · MIT</sub> | Delegation-aware AI-agent security gateway with JWT auth, RBAC/ABAC policies, tenant isolation, MCP routing, and a hash-linked audit trail. |
 | **[Sentinel-AI](https://github.com/nimeshupadhyay12/Sentinel-AI)**<br><sub>Python · React · MIT</sub> | Explainable insider-threat detection with adaptive response simulation and a React SOC dashboard. |
