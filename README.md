@@ -18,7 +18,7 @@
 
 <br>
 
-<img src="./contrib-heatmap.svg" width="860" alt="Nimesh's real GitHub contribution graph for the last year: 184 contributions, current streak 2 days, longest 3 days" />
+<img src="./contrib-heatmap.svg" width="860" alt="Nimesh's real GitHub contribution graph for the last year" />
 
 </div>
 
